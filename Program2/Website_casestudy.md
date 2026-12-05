@@ -5,28 +5,28 @@
 #### 1. Open the Binomial module in your Web application.
 [Visit the Website](https://sharasunilkottari-pixel.github.io/SDAV_Lab/Program2/)\
 On opening the web application the following screen for binomial distributions pops up.
-<img width="1390" height="820" alt="image" src="https://github.com/user-attachments/assets/856c2719-4d54-4de0-aca5-82b9a0069d5f" />
+<img width="1432" height="727" alt="image" src="https://github.com/user-attachments/assets/60fb5fcb-4f4b-4e4d-87c8-4c33686b8e34" />
 
 #### 2. Enter n = 20 and p = 0.05.
 We can set the values to n=20 and p=0.05.
-<img width="1382" height="822" alt="image" src="https://github.com/user-attachments/assets/b33a3d2a-6610-47e6-9e9b-09b1059ae624" />
+<img width="1345" height="625" alt="image" src="https://github.com/user-attachments/assets/00609fbc-58aa-4e57-9b79-02a019bcb1c8" />
 
 #### 3. Calculate the mean, variance, and probability of exactly 2 defects.
 On clicking update. The values of mean and variance is found, and then by setting the value of k to 2 we can find the probability of exactly 2 defects.
-<img width="1387" height="822" alt="image" src="https://github.com/user-attachments/assets/f54e402d-fa5d-4e81-ad0c-9991c6d1a663" />
-<img width="1410" height="667" alt="image" src="https://github.com/user-attachments/assets/3ca98aa3-e078-4f41-9255-1be1664eaf2f" />
+<img width="1242" height="632" alt="image" src="https://github.com/user-attachments/assets/4a2d613d-7e36-41e1-be81-45ebf89b366e" />
+<img width="1187" height="605" alt="image" src="https://github.com/user-attachments/assets/81579106-3970-4ca0-ad9e-f6a4eb3344ea" />
 From the created website we find that the mean = 1,variance = 0.95 and P(X=2) = 0.18867680.
 
 #### 4. View the PMF graph. The horizontal axis represents the number of defects and the vertical axis represents the probability of each count.
-<img width="1372" height="532" alt="image" src="https://github.com/user-attachments/assets/81d39682-cc18-4ac6-9e8d-5bb2955561bd" />
+<img width="1282" height="506" alt="image" src="https://github.com/user-attachments/assets/9b210e52-b14e-4d6f-9838-3d656d0d228b" />
 
 #### 5. Change the defect probability from 0.05 to 0.10. Observe how the distribution shifts toward larger defect counts.
 On changing the p value from 0.05 to 0.10 the graph changes to:
-<img width="1372" height="530" alt="image" src="https://github.com/user-attachments/assets/4c694e5c-14c3-4b1c-9403-25b742a78109" />
+<img width="1280" height="501" alt="image" src="https://github.com/user-attachments/assets/873e6732-630c-4a94-8c37-9864f8b02442" />
 We can observe that The probability mass function (PMF) shifts to the right as the expected number of defects doubles from 1 to 2. The distribution also spreads out more due to the higher variance.
 
 #### 6. Open the Poisson module and enter λ = 5 for 100 inspected products. Compare the Poisson probabilities with the Binomial results.
-<img width="1392" height="822" alt="image" src="https://github.com/user-attachments/assets/0f72e501-24f8-4b66-8508-65a8505d3df8" />
+<img width="1245" height="677" alt="image" src="https://github.com/user-attachments/assets/cbdb7412-00d9-473d-8ef2-03915737e288" />
 On comparing Binomial(100,0.05) and Poisson(5) for 100 inspections:
 <img width="722" height="160" alt="image" src="https://github.com/user-attachments/assets/d87a1846-7ddf-4330-9f9c-a65f994ce0d9" />
 
@@ -70,7 +70,7 @@ The variance formula is Var(X) = np(1 - p).\
 Because the variance nearly doubles, the distribution becomes flatter and more dispersed across a wider range of possible defect values.
 
 Poisson Approximation:\
-<img width="1375" height="530" alt="image" src="https://github.com/user-attachments/assets/ac4c0709-b285-4f54-9288-79f06de0d140" />
+<img width="1232" height="522" alt="image" src="https://github.com/user-attachments/assets/f9cc614d-3c78-4dbe-8f0a-2c7279f4f53e" />
 Rate parameter λ=5:The mean is centred precisely at 5, marked by the dashed red line.\
 Twin modes at X = 4 and X = 5:Both values share the highest probability at roughly 17.5%.\
 Mild right skew:The bulk of events clusters between 2 and 8, with a thin tail stretching out toward 13 and beyond.\
@@ -99,23 +99,23 @@ Therefore,\
 <img width="732" height="156" alt="image" src="https://github.com/user-attachments/assets/4f0b8feb-8093-4b15-8ed8-39abaf9f935c" />
 
 #### 2. Select Binomial: Set n = 100 and p = 0.0225 . Calculate the probability of exactly 3 failures and view the PMF.
-<img width="1390" height="492" alt="image" src="https://github.com/user-attachments/assets/9ba80edf-84a2-44df-97b0-77a5f60a6983" />
-<img width="557" height="656" alt="image" src="https://github.com/user-attachments/assets/f3a5b801-de01-48f4-9327-2379a1691d5f" />
-<img width="1371" height="532" alt="image" src="https://github.com/user-attachments/assets/9a3df390-86ba-4cae-ac7d-68d81d6cb69e" />
+<img width="1252" height="631" alt="image" src="https://github.com/user-attachments/assets/5d1de42a-6f02-44de-8418-6c9af0f18a47" />
+<img width="1207" height="592" alt="image" src="https://github.com/user-attachments/assets/87b37be1-29bb-4604-993e-6ddcc12ad7df" />
+<img width="1217" height="507" alt="image" src="https://github.com/user-attachments/assets/1985dfff-0fdd-417b-b4ec-efa512976403" />
 
 #### 3. Select Poisson: Set λ = 3. Calculate the probabilities of 0, 1, 2, 3, and higher alert counts. View the graph.
-<img width="1382" height="647" alt="image" src="https://github.com/user-attachments/assets/cff4b458-3a69-4a6d-bc80-721652636323" />
-Probability values,
+<img width="1222" height="677" alt="image" src="https://github.com/user-attachments/assets/ea2498e1-e903-4363-bc7c-d9d8b6f59bb3" />
+Probability values,\
 <img width="726" height="210" alt="image" src="https://github.com/user-attachments/assets/9850337a-995d-46d3-b89a-891838dda491" />
-<img width="1380" height="540" alt="image" src="https://github.com/user-attachments/assets/2abb308c-5cde-4cc6-973e-26358983fefa" />
+<img width="1251" height="530" alt="image" src="https://github.com/user-attachments/assets/89506658-392d-481f-9506-9551d4419a11" />
 
 #### 4. Experiment with A: Compare λ = 2, λ = 3, and λ = 5. Observe how the distribution shifts as the average alert count increases.
 For λ=2,\
-<img width="1380" height="535" alt="image" src="https://github.com/user-attachments/assets/f6bc6174-b71b-49d1-919b-a0d3cb8a088f" />
+<img width="1185" height="522" alt="image" src="https://github.com/user-attachments/assets/7d7fc848-3a14-4c38-ae15-fd1e50dcad6c" />
 For λ=3,\
-<img width="1380" height="540" alt="image" src="https://github.com/user-attachments/assets/a89a341c-612a-44b5-9cde-e26fa65cf13c" />
+<img width="1251" height="530" alt="image" src="https://github.com/user-attachments/assets/de3dc962-6ff3-46a9-b881-4ba88f41fc09" />
 For λ=5,\
-<img width="1377" height="542" alt="image" src="https://github.com/user-attachments/assets/38d91c26-a12b-495d-b234-0d2f49a0da1d" />
+<img width="1202" height="531" alt="image" src="https://github.com/user-attachments/assets/fe0b9263-4dcf-4cde-8f82-90e3ffcd755d" />
 
 #### 5. Select Geometric: Set p = 0.8. Calculate the probability of success on the first, second, and third attempts.
 <img width="1377" height="647" alt="image" src="https://github.com/user-attachments/assets/accc901a-a553-41cc-b8d2-799287b38f0f" />
