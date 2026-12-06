@@ -1,5 +1,5 @@
 
-[Web Application Link](https://sharasunilkottari-pixel.github.io/SDAV_Lab/Program3/)
+[Web Application Link](https://sharasunilkottari-pixel.github.io/SDAV_Lab/Program3/#/home)
 
 ### Prompt 1: Create the basic application
 Create an interactive educational web application titled “Continuous Probability Distributions: Industry Applications” for undergraduate AIML students.\
