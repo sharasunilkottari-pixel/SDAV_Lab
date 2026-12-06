@@ -1,4 +1,4 @@
-###### Code Explanation
+# Code Explanation
 
 The first step is to  import libraires which will be used to calculate mean, variance and other statistical measures easier. \
 The imported modules include:\
