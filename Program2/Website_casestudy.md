@@ -1,9 +1,10 @@
 # Industry use cases for the Discrete Probability Distributions
 
+## Link: [Go to website](https://sharasunilkottari-pixel.github.io/SDAV_Lab/Program2/)
+
 ### CASE 1:Manufacturing quality control - Analyze defective products on a production line. 
 
 #### 1. Open the Binomial module in your Web application.
-[Visit the Website](https://sharasunilkottari-pixel.github.io/SDAV_Lab/Program2/.)\
 On opening the web application the following screen for binomial distributions pops up.
 <img width="1432" height="727" alt="image" src="https://github.com/user-attachments/assets/60fb5fcb-4f4b-4e4d-87c8-4c33686b8e34" />
 
