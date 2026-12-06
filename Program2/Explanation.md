@@ -1,4 +1,4 @@
-Program  2
+###### Code Explanation
 
 The first step is to  import libraires which will be used to calculate mean, variance and other statistical measures easier. \
 The imported modules include:\
@@ -11,7 +11,7 @@ The imported modules include:\
 Then the second step is to use the command “np.random.seed(42)” makes all subsequent "random" outputs completely reproducible.\
 NOTE:The number inside can be changed its up to the person programming but 42 is used among most programmers.
 
-PART 1: BINOMIAL DISTRIBUTION
+#### PART 1: BINOMIAL DISTRIBUTION
 Binomial Distribution is counting the number of successes in a fixed number of independent trials.\
 Its denoted  by:   X ~ Binomial(n, p)		where, n = no. of trials\
 							                                 p = probability of success
@@ -37,7 +37,7 @@ Line 20: This line displays the legend box.\
 Line 21: This line helps add see-through horizontal lines across the chart to ease tracing and read the heights or values.\
 Line 22,23: It adds spacing so no labels or titles get cut off, then opens the window to display the finished chart.
 
-PART 2: POISSON DISTRIBUTION
+#### PART 2: POISSON DISTRIBUTION
 
 Poisson Distribution is counting the number of events occurring within a fixed interval of time or space.\
 Its denoted  by:   X ~ Poisson(λ)		where, λ = average rate of occurrence
@@ -63,7 +63,7 @@ Line 19:  This line helps add see-through horizontal lines across the chart to e
 Line 20, 21: It adds spacing so no labels or titles get cut off, then opens the window to display the finished chart.\
 
 
-PART 3: GEOMETRIC DISTRIBUTION
+#### PART 3: GEOMETRIC DISTRIBUTION
 
 Geometric Distribution is modeling the number of trials needed to get the first success in repeated independent Bernoulli trials.\
 Its denoted by:X ~ Geometric(p)	     where, p = probability of success in each trial
