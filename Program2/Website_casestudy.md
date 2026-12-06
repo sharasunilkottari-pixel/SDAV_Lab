@@ -31,8 +31,8 @@ On comparing Binomial(100,0.05) and Poisson(5) for 100 inspections:
 <img width="722" height="160" alt="image" src="https://github.com/user-attachments/assets/d87a1846-7ddf-4330-9f9c-a65f994ce0d9" />
 
 #### 7. Open the Geometric module and enter p = 0.05. Examine the probability of detecting the first defect on different inspection attempts.
-<img width="1392" height="832" alt="image" src="https://github.com/user-attachments/assets/6c2091e8-16f6-4fa0-9409-971c461aeb4a" />
-<img width="1382" height="532" alt="image" src="https://github.com/user-attachments/assets/9a98db55-39d2-47c2-b5a7-72cf7bd884bf" />
+<img width="1305" height="665" alt="image" src="https://github.com/user-attachments/assets/a2d7b228-7ca7-4699-973a-5d13361ae1bc" />
+<img width="1292" height="527" alt="image" src="https://github.com/user-attachments/assets/805fd0ed-c45c-4b77-b079-81cd0243ebba" />
 
 Table with probability values:\
 <img width="722" height="315" alt="image" src="https://github.com/user-attachments/assets/d3cd9345-c679-432e-9add-d69f7ce947a3" />
@@ -105,8 +105,8 @@ Therefore,\
 
 #### 3. Select Poisson: Set λ = 3. Calculate the probabilities of 0, 1, 2, 3, and higher alert counts. View the graph.
 <img width="1222" height="677" alt="image" src="https://github.com/user-attachments/assets/ea2498e1-e903-4363-bc7c-d9d8b6f59bb3" />
-Probability values,\
-<img width="726" height="210" alt="image" src="https://github.com/user-attachments/assets/9850337a-995d-46d3-b89a-891838dda491" />
+Probability values,
+<img width="1881" height="544" alt="image" src="https://github.com/user-attachments/assets/29c8a473-6aa8-41f0-b27a-4eedb062b1e6" />
 <img width="1251" height="530" alt="image" src="https://github.com/user-attachments/assets/89506658-392d-481f-9506-9551d4419a11" />
 
 #### 4. Experiment with A: Compare λ = 2, λ = 3, and λ = 5. Observe how the distribution shifts as the average alert count increases.
@@ -118,14 +118,16 @@ For λ=5,\
 <img width="1202" height="531" alt="image" src="https://github.com/user-attachments/assets/fe0b9263-4dcf-4cde-8f82-90e3ffcd755d" />
 
 #### 5. Select Geometric: Set p = 0.8. Calculate the probability of success on the first, second, and third attempts.
-<img width="1377" height="647" alt="image" src="https://github.com/user-attachments/assets/accc901a-a553-41cc-b8d2-799287b38f0f" />
+<img width="1277" height="652" alt="image" src="https://github.com/user-attachments/assets/297eaa16-ba1c-4c2e-8f1c-6247a0cb4807" />
 Probability of success on the first, second, and third attempts,
 <img width="720" height="100" alt="image" src="https://github.com/user-attachments/assets/9a5e55bf-432c-4a67-a6c1-148e8a8f49fc" />
 
 #### 6. Interpret the results: Discuss whether the calculated probabilities could help the operations team plan monitoring thresholds, investigate failures, or evaluate retry policies.
 1.Failure Anomaly Detection (Binomial):\
-In a batch of 100 requests, seeing more than 5 or 6 failures has a negligible probability under baseline operations (p = 0.0225). If failures exceed this, an investigation should trigger immediately.\
+In a batch of 100 requests, seeing more than 5 or 6 failures has a negligible probability under baseline operations (p = 0.0225). If failures exceed this, an investigation should trigger immediately.
+
 2.Alert Thresholds (Poisson):\
-Since observing 6 or more alerts in a 10-minute window has only an 8.4% probability under normal conditions, the operations team can set an automated alarm threshold at ≥6 or ≥7 alerts to minimize false positives while catching true anomalies.\
+Since observing 6 or more alerts in a 10-minute window has only an 8.4% probability under normal conditions, the operations team can set an automated alarm threshold at ≥6 or ≥7 alerts to minimize false positives while catching true anomalies.
+
 3.Retry Strategy Optimization (Geometric):\
 Because 99.2% of requests resolve within 3 attempts, setting a hard cap of 2 to 3 retries avoids wasting server resources or contributing to retry storms during severe outages.
