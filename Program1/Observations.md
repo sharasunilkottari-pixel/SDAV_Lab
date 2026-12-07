@@ -1,7 +1,7 @@
 # Observation
 
-### **Classical Probability – Sample Space**
-#### **<ins>Experiment: Tossing two coins simultaneously.</ins>**
+## **Classical Probability – Sample Space**
+### **<ins>Experiment: Tossing two coins simultaneously.</ins>**
 Output: [('H', 'H'), ('H', 'T'), ('T', 'H'), ('T', 'T')]
 
 Observations:
@@ -15,7 +15,7 @@ Effect of varying parameters:
 - For n coins, the total number of outcomes is (2^n).
 - For example, 3 coins produce 8 possible outcomes, while 4 coins produce 16.
 
-#### **<ins>Experiment: Finding the probability of getting two heads when tossing two coins.</ins>**
+### **<ins>Experiment: Finding the probability of getting two heads when tossing two coins.</ins>**
 Output: P(2 Heads) = 0.25 (25%)
 
 Observations:
@@ -29,8 +29,8 @@ Effect of varying parameters:
 - For example, the probability of getting all heads decreases as the number of coins increases.
 - For n fair coins, the probability of getting all heads is (1/2^n).
 
-### **Classical Probability – Dice Addition Rule**
-#### **<ins>Experiment: Dice – Addition Rule of Probability</ins>**
+## **Classical Probability – Dice Addition Rule**
+### **<ins>Experiment: Dice – Addition Rule of Probability</ins>**
 - Event A: Getting an even number = 6.
 - Event B: Getting a number greater than 3 = 6.
 Output: P(A ∪ B) = 0.6667 (66.67%)\
@@ -48,8 +48,8 @@ Effect of varying parameters:
 - If the two events have more common outcomes, their intersection probability increases.
 - If the events are mutually exclusive, their intersection is zero, and their probabilities can simply be added.
   
-### **Empirical Probability**
-#### **<ins>Experiment: Simulating coin tosses for different numbers of trials.</ins>**
+## **Empirical Probability**
+### **<ins>Experiment: Simulating coin tosses for different numbers of trials.</ins>**
 Output:
 | Number of trials ($n$) | Probability of Heads |
 | :--- | :--- |
@@ -70,8 +70,8 @@ Effect of varying parameters:
 - Decreasing the number of trials causes greater fluctuations in the results.
 - Increasing the number of trials does not guarantee that the probability will increase; instead, it tends to stabilize around the theoretical value.
 
-### **Bayes' Theorem**
-#### **<ins>Experiment: Medical Test Problem.</ins>** 
+## **Bayes' Theorem**
+### **<ins>Experiment: Medical Test Problem.</ins>** 
 Given Parameter:
 | Parameter | Value | Meaning |
 | :--- | :--- | :--- |
@@ -95,7 +95,7 @@ Effect of varying parameters:
 - Increasing sensitivity: The probability of correctly identifying a person with the disease increases.
 - Increasing the false-positive rate: The probability of actually having the disease after a positive result decreases.
 
-### **Visualization**
+## **Visualization**
 Graph observations
 1. The blue line represents the empirical probability of getting heads as the number of coin tosses increases.
 2. The red dashed horizontal line represents the theoretical probability of 0.5 (50%).
