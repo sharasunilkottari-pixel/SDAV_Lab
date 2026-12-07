@@ -1,6 +1,6 @@
 # Observations
 
-### **Binomial Distribution**
+## **Binomial Distribution**
 Parameters: (n=20,p=0.35)
 
 1. The mean is 7, indicating that the expected number of successes is 7 out of 20 trials.
@@ -11,7 +11,7 @@ Parameters: (n=20,p=0.35)
 6. The probability of getting exactly 7 successes is 0.1844 (18.44%).
 7. From the graph, the highest probability occurs around 7 successes, and the red dashed line represents the mean.
 
-### **Poisson Distribution**
+## **Poisson Distribution**
 Parameters: (lambda = 1, 3, 5, 10)
 
 1. The Poisson distribution is used to model the number of events occurring within a fixed interval.
@@ -30,7 +30,7 @@ Comparison of theoretical and simulated means:
 | 5 | 5.0 | 4.9876 |
 | 10 | 10.0 | 10.0718 |
 
-### **Geometric Distribution**
+## **Geometric Distribution**
 Parameter: (p=0.3)
 
 Observations:
@@ -41,8 +41,8 @@ Observations:
 5. From the graph, the highest probability occurs at the first trial.
 6. The probability decreases as the trial number increases, showing that the first success is more likely to occur in the earlier trials.
 
-### **More information on graph**
-#### **Binomial Graph:**
+## **More information on graph**
+### **Binomial Graph:**
 A. Varying n (number of trials), keeping p constant:
 - Increasing n shifts the mean towards a higher number of successes.
 - The distribution becomes wider because the variance increases.
@@ -56,7 +56,7 @@ B. Varying p (probability of success), keeping n constant:
 - At p = 0.5, the distribution is symmetric.
 - For p below 0.5, it is positively skewed; for p above 0.5, it is negatively skewed.
 
-#### **Poisson Graph:**
+### **Poisson Graph:**
 A. Increasing λ:
 - The mean and variance both increase.
 - The distribution shifts towards a higher number of events.
@@ -69,7 +69,7 @@ B. Decreasing λ:
 - Probability becomes concentrated around smaller event counts.
 - The distribution becomes more positively skewed.
 
-#### **Geometric Graph:**
+### **Geometric Graph:**
 A. Increasing p (probability of success):
 - The probability of success on the first trial increases.
 - The graph becomes steeper and decreases more rapidly.
